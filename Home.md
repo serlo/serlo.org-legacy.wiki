@@ -1,1 +1,1 @@
-Welcome to the serlo.org wiki!
+Welcome to the athene2 wiki!
