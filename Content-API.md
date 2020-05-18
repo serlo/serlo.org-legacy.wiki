@@ -1,5 +1,5 @@
 We offer an API for all learning content on serlo.org.  
-(There is a separate [API for the metadata of the content](https://github.com/serlo-org/athene2/wiki/Content-Metadata-API).)
+(There is a separate [API for the metadata of the content](https://github.com/serlo/serlo.org/wiki/Content-Metadata-API).)
 
 ## Recommended Option
 
@@ -58,5 +58,5 @@ window.addEventListener('message', e => {
 ```
 
 ## Any Problems or Suggestions?
-If that still doesn't fit your use case or you run into any issues, feel free to [create an issue](https://github.com/serlo-org/athene2/issues/new).
+If that still doesn't fit your use case or you run into any issues, feel free to [create an issue](https://github.com/serlo/serlo.org/issues/new).
 
