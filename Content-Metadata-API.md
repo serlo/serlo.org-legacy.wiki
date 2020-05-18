@@ -1,5 +1,5 @@
 We offer an export of metadata for all learning content on serlo.org.  
-(There is a separate [API for the content itself](https://github.com/serlo-org/athene2/wiki/Content-API).)
+(There is a separate [API for the content itself](https://github.com/serlo/serlo.org/wiki/Content-API).)
 
 # Articles
 - https://de.serlo.org/entity/api/json/export/article
