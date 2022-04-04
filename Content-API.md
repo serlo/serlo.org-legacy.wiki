@@ -3,7 +3,7 @@
 We are in the progress of moving to a new infrastructure and
 this API will be simplified.
 
-We will only support `?contentOnly` and the
+We will only support our [recommended option](#recommended-option) `?contentOnly` and the
 [content height](#content-height) will no longer be send.
 
 If you rely on one of the [other options](#further-customization) please get in touch.
