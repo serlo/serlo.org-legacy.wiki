@@ -1,3 +1,7 @@
+# ⚠️ Deprecated: This version is not supported any more. Please refer to https://lenabi.serlo.org/metadata-api for the new version
+
+---
+
 We offer an export of metadata for all learning content on serlo.org.  
 (There is a separate [API for the content itself](https://github.com/serlo/serlo.org/wiki/Content-API).)
 
