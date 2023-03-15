@@ -1,4 +1,8 @@
 ---
+### :warning: This documentation is deprecated. Please go to https://github.com/serlo/documentation/wiki/iframe-API for the current version of the Content API.
+---
+
+---
 ### :warning: This API will change soon.
 We are in the progress of moving to a new infrastructure and
 this API will be simplified.
