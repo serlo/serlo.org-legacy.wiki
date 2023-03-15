@@ -1,4 +1,5 @@
-# ⚠️ Deprecated: This version is not supported any more. Please refer to https://lenabi.serlo.org/metadata-api for the new version
+---
+### ⚠️ Deprecated: This version is not supported any more. Please refer to https://lenabi.serlo.org/metadata-api for the new version
 
 ---
 
