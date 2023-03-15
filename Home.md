@@ -1,1 +1,1 @@
-Welcome to the wiki of https://serlo.org
+:warning: Please got to https://github.com/serlo/documentation/wiki for the current documentation.
